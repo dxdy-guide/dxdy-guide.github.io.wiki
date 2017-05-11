@@ -9,3 +9,5 @@
     * [История математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/История-математики)
     * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
 * [Обсуждения физики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-физики)
+
+    * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
