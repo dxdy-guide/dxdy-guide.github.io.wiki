@@ -8,6 +8,7 @@
     * [Математическая библиотека](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Математическая-библиотека)
     * [История математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/История-математики)
     * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
+    * [Математика кусочками](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Математика-кусочками)
 * [Обсуждения физики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-физики)
 
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
