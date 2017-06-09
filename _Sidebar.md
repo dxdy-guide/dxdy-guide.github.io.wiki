@@ -1,3 +1,5 @@
+[Оглавление](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki)
+
 [Обсуждения математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-математики)
 
   * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
