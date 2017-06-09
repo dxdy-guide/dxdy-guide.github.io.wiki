@@ -14,4 +14,5 @@
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
     * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
     * [Астрономия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия)
+    * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
     * [Физика морских РАковин](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Физика-морских-РАковин)
