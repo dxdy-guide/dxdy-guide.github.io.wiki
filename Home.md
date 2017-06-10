@@ -15,4 +15,4 @@
     * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
     * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
-    * [Физика от phoba](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Физика-от-phoba)
+    * [Привет от phoba](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Привет-от-phoba)
