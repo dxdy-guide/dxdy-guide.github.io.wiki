@@ -1,13 +1,13 @@
 [Оглавление](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki)
 
-[Обсуждения математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-математики)
+Обсуждения математики
 
   * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
   * [Разделы математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Разделы-математики)
   * [История математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/История-математики)
   * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
 
-[Обсуждения физики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-физики)
+Физика, химия и астрономия
 
   * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
   * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
