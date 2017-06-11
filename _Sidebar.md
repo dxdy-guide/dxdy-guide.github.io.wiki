@@ -6,6 +6,7 @@
   * [Разделы математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Разделы-математики)
   * [История математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/История-математики)
   * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
+  * [Математическая библиотека](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Математическая-библиотека)
 
 Физика, химия и астрономия
 
