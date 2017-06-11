@@ -8,7 +8,7 @@
 
 Физика, химия и астрономия
 
-  * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
   * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
+  * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
   * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
   * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
