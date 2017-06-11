@@ -4,9 +4,7 @@
 
     * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
     * [Разделы математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Разделы-математики)
-    * [История математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/История-математики)
     * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
-    * [Математическая библиотека](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Математическая-библиотека)
 * Обсуждения физики, химии и астрономии
 
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
