@@ -2,4 +2,4 @@
 
 [Теория динамической решётки эфира. Эфирный вихрь](http://zaryad.com/forum/threads/teorija-dinamicheskoj-reshetki-ehfira.8906/)
 
-=)
+Ну какой же форум dxdy.ru без вездесущего Ракушечника? =)
