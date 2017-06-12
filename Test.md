@@ -2,6 +2,7 @@
 
 [[Home]]
 [[О математике вообще]]
+[[О-математике-вообще]]
 
 [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
 [Home](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Home)
