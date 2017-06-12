@@ -201,3 +201,5 @@ http://dxdy.ru/post184689.html#p184689
 http://dxdy.ru/topic35257.html
 http://dxdy.ru/post344075.html#p344075
 http://dxdy.ru/post347272.html#p347272
+http://dxdy.ru/post351029.html#p351029
+http://dxdy.ru/post353917.html#p353917
