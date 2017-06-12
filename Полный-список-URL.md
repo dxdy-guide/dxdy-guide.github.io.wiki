@@ -227,3 +227,4 @@ http://dxdy.ru/post813852.html#p813852
 http://dxdy.ru/topic6591.html
 http://dxdy.ru/topic44989.html
 http://dxdy.ru/post30119.html#p30119
+http://dxdy.ru/topic13014.html
