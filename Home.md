@@ -12,7 +12,7 @@
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
     * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
-    * [Биология и медицина] (https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Биология-и-медицина)
+    * [Биология и медицина](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Биология-и-медицина)
 
 * Прочие обсуждения
 
