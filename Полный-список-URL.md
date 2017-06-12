@@ -170,3 +170,4 @@ http://dxdy.ru/topic116671.html
 http://dxdy.ru/topic114250.html
 http://dxdy.ru/topic110113.html
 http://dxdy.ru/topic62692.html
+http://dxdy.ru/topic113616.html
