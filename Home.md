@@ -6,12 +6,13 @@
     * [Разделы математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Разделы-математики)
     * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
 
-* Обсуждения физики, химии и астрономии
+* Обсуждения естественных наук
 
     * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
     * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
+    * [Биология и медицина] (https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Биология-и-медицина)
 
 * Прочие обсуждения
 
