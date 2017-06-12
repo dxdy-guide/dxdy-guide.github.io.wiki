@@ -206,3 +206,4 @@ http://dxdy.ru/post351029.html#p351029
 http://dxdy.ru/post353917.html#p353917
 http://dxdy.ru/post355149.html#p355149
 http://dxdy.ru/post569170.html#p569170
+http://dxdy.ru/topic24243.html
