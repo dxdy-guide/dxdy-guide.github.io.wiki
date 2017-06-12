@@ -180,3 +180,4 @@ http://dxdy.ru/topic61232.html
 http://dxdy.ru/topic112650.html
 http://dxdy.ru/topic43683.html
 http://dxdy.ru/post1168712.html#p1168712
+http://dxdy.ru/post1121832.html#p1121832
