@@ -212,3 +212,4 @@ http://dxdy.ru/topic24243.html
 http://dxdy.ru/post257168.html#p257168
 http://dxdy.ru/topic75769.html
 http://dxdy.ru/post624153.html#p624153
+http://dxdy.ru/topic47717.html
