@@ -1,5 +1,7 @@
 ## Оглавление
 
+[Статистика форума](http://dxdy.ru/topic101371.html)
+
 * Обсуждения математики
 
     * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
