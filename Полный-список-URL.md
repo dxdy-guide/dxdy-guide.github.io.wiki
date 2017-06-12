@@ -178,3 +178,4 @@ http://dxdy.ru/topic100748.html
 http://dxdy.ru/topic109596.html
 http://dxdy.ru/topic61232.html
 http://dxdy.ru/topic112650.html
+http://dxdy.ru/topic43683.html
