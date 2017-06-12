@@ -12,3 +12,6 @@
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
     * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
+
+
+[Полный список URL](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Полный-список-URL) *Здесь можно проверить, добавлена ли уже тема / сообщение в "Избранное", используя поиск Ctrl+F*
