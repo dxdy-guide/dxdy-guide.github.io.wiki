@@ -5,6 +5,8 @@
     * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
     * [Разделы математики](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Разделы-математики)
     * [Олимпиадная математика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Олимпиадная-математика)
+
+
 * Обсуждения физики, химии и астрономии
 
     * [О физике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-физике-вообще)
@@ -13,5 +15,8 @@
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
     * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
 
+* Междисциплинарные обсуждения
+
+   * [Философия и методология науки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Философия-и-методология-науки)
 
 [Полный список URL](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Полный-список-URL) *Здесь можно проверить, добавлена ли уже тема / сообщение в "Избранное", используя поиск Ctrl+F. РЕДАКТОРАМ: добавляя в каталог новую ссылку, ОБЯЗАТЕЛЬНО копируйте ее на эту страницу.*
