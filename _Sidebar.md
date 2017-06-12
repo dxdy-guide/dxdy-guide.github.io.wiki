@@ -14,7 +14,7 @@
   * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
   * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
 
-* Междисциплинарные обсуждения
+Междисциплинарные обсуждения
 
   * [Философия и методология науки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Философия-и-методология-науки)
   * [Обсуждения лженауки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-лженауки)
