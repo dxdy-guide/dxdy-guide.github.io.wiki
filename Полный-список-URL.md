@@ -3,6 +3,7 @@
 РЕДАКТОРАМ: добавляя в каталог новую ссылку, ОБЯЗАТЕЛЬНО копируйте ее на эту страницу.
 
 http://dxdy.ru/topic97264.html
+http://dxdy.ru/topic107417.html
 http://dxdy.ru/topic105423.html
 http://dxdy.ru/topic105502.html
 http://dxdy.ru/topic49703.html
