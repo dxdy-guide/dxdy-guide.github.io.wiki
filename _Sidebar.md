@@ -13,10 +13,10 @@
   * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
   * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
 
-Междисциплинарные обсуждения
+Прочие обсуждения
 
-  * [Философия и методология науки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Философия-и-методология-науки)
-  * [Обсуждения лженауки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-лженауки)
-  * [Междисциплинарные списки литературы](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Междисциплинарные-списки-литературы)
+  * [Междисциплинарный раздел](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Междисциплинарный-раздел)
+  * [Гуманитарный раздел](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Гуманитарный-раздел)
+  * [Беседы за чайным столом](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Беседы-за-чайным-столом)
 
 [**Полный список URL**](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Полный-список-URL)
