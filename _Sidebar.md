@@ -13,3 +13,9 @@
   * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
   * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
   * [Химия](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Химия)
+
+* Междисциплинарные обсуждения
+
+  * [Философия и методология науки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Философия-и-методология-науки)
+  * [Обсуждения лженауки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-лженауки)
+  * [Междисциплинарные списки литературы](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Междисциплинарные-списки-литературы)
