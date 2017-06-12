@@ -1,5 +1,7 @@
 [Стихи](http://dxdy.ru/topic74525.html)
 
+[Мысли и афоризмы dxdy.ru](http://dxdy.ru/topic98595.html)
+
 [Наши Учителя и кумиры](http://dxdy.ru/topic61492.html)
 
 [Книги, или ловим волны](http://dxdy.ru/topic110584.html)\
@@ -8,3 +10,4 @@ _Любимые книги участников dxdy_
 [Ваша любимая музыка](http://dxdy.ru/topic111118.html)
 
 [Книги, не попавшие нам в руки вовремя](http://dxdy.ru/topic113879.html)
+
