@@ -19,12 +19,6 @@
     * [Гуманитарный раздел](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Гуманитарный-раздел)
     * [Беседы за чайным столом](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Беседы-за-чайным-столом)
 
-* Междисциплинарные обсуждения
-
-    * [Философия и методология науки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Философия-и-методология-науки)
-    * [Обсуждения лженауки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Обсуждения-лженауки)
-    * [Междисциплинарные списки литературы](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Междисциплинарные-списки-литературы)
-
 
 * Беседы за чайным столом
     * [Юмор](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Юмор)
