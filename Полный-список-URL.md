@@ -8,6 +8,7 @@ http://dxdy.ru/topic21369.html
 http://dxdy.ru/topic104365.html
 http://dxdy.ru/topic107417.html
 http://dxdy.ru/topic105423.html
+http://dxdy.ru/topic109553.html
 http://dxdy.ru/topic105502.html
 http://dxdy.ru/topic49703.html
 http://dxdy.ru/topic104065.html
