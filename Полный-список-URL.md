@@ -198,3 +198,4 @@ http://dxdy.ru/topic1257.html
 http://dxdy.ru/post335929.html#p335929
 http://dxdy.ru/post184689.html#p184689
 http://dxdy.ru/topic35257.html
+http://dxdy.ru/post344075.html#p344075
