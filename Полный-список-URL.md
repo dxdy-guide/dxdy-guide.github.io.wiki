@@ -86,7 +86,6 @@ http://dxdy.ru/topic85172.html
 http://dxdy.ru/topic74247.html
 http://dxdy.ru/topic90201.html
 http://dxdy.ru/topic61443.html
-http://dxdy.ru/topic70316.html
 http://dxdy.ru/topic94719.html
 http://dxdy.ru/post1099408.html#p1099408
 http://dxdy.ru/topic64814.html
