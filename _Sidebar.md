@@ -1,5 +1,7 @@
 [Оглавление](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki)
 
+[Статистика форума](http://rockclimber.dxdy.ru/ords/)
+
 Обсуждения математики
 
   * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
