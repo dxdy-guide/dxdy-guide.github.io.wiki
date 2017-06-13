@@ -5,6 +5,8 @@
 [Книги, или ловим волны](http://dxdy.ru/topic110584.html)\
 _Любимые книги участников dxdy_
 
+[Научные книги, оставившие след](http://dxdy.ru/topic37967.html)
+
 [Стихи](http://dxdy.ru/topic74525.html)
 
 [Ваша любимая музыка](http://dxdy.ru/topic111118.html)
