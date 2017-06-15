@@ -4,6 +4,7 @@
 
 http://dxdy.ru/topic116440.html
 http://dxdy.ru/topic79964.html
+http://dxdy.ru/post1071346.html#p1071346
 http://dxdy.ru/post1054240.html#p1054240
 http://dxdy.ru/post1054458.html#p1054458
 http://dxdy.ru/post1215040.html#p1215040
