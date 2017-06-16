@@ -10,6 +10,7 @@
 
 * Обсуждения физики, химии и астрономии
 
+    * [О физике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-физике-вообще)
     * [Общая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Общая-физика)
     * [Теоретическая физика](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Теоретическая-физика)
     * [Астрономия и космология](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Астрономия-и-космология)
