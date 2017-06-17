@@ -434,3 +434,5 @@ http://dxdy.ru/topic5844.html
 http://dxdy.ru/post1156586.html#p1156586
 http://dxdy.ru/topic100803.html
 http://dxdy.ru/topic116911.html
+http://dxdy.ru/topic115535.html
+http://dxdy.ru/topic115521.html
