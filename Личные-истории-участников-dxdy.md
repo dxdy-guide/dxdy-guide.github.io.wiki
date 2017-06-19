@@ -1,3 +1,5 @@
+См. также пункт **Личные истории и вкусы** на странице * [Всякая всячина (М)](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Всякая-всячина-(М))
+
 [Мысли и афоризмы dxdy.ru](http://dxdy.ru/topic98595.html)
 
 [Наши Учителя и кумиры](http://dxdy.ru/topic61492.html)
