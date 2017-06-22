@@ -2,6 +2,42 @@
 
 РЕДАКТОРАМ: добавляя в каталог новую ссылку, ОБЯЗАТЕЛЬНО копируйте ее на эту страницу.
 
+http://dxdy.ru/topic16091.html
+http://dxdy.ru/topic15234.html
+http://dxdy.ru/topic6730.html
+http://dxdy.ru/topic7149.html
+http://dxdy.ru/topic13412.html
+http://dxdy.ru/topic22127.html
+http://dxdy.ru/topic35938.html
+http://dxdy.ru/topic58155.html
+http://dxdy.ru/topic58156.html
+http://dxdy.ru/topic76238.html
+http://dxdy.ru/topic107352.html
+http://dxdy.ru/topic36669.html
+http://dxdy.ru/topic12934.html
+http://dxdy.ru/topic16929.html
+http://dxdy.ru/topic14155.html
+http://dxdy.ru/topic4252.html
+http://dxdy.ru/topic43911.html
+http://dxdy.ru/topic47053.html
+http://dxdy.ru/topic61060.html
+http://dxdy.ru/topic77344.html
+http://dxdy.ru/topic93105.html
+http://dxdy.ru/topic95968.html
+http://dxdy.ru/post1062941.html
+http://dxdy.ru/topic106519.html
+http://dxdy.ru/topic117698.html
+http://dxdy.ru/topic102739.html
+http://dxdy.ru/post195860.html
+http://dxdy.ru/topic27811.html
+http://dxdy.ru/topic33371.html
+http://dxdy.ru/topic37030.html
+http://dxdy.ru/topic5977.html
+http://dxdy.ru/topic44644.html
+http://dxdy.ru/topic45876.html
+http://dxdy.ru/topic70847.html
+http://dxdy.ru/topic88859.html
+http://dxdy.ru/post1194764.html
 http://dxdy.ru/post1098787.html#p1098787
 http://dxdy.ru/topic118943.html
 http://dxdy.ru/topic36628.html
