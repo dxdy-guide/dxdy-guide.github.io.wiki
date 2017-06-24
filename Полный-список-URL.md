@@ -252,8 +252,6 @@ http://dxdy.ru/topic85622.html
 http://dxdy.ru/topic54732.html
 http://dxdy.ru/post789167.html#p789167
 http://dxdy.ru/post104192.html#p104192
-http://dxdy.ru/post75790.html#p75790
-http://dxdy.ru/topic21984.html
 http://dxdy.ru/topic62071.html
 http://dxdy.ru/post758509.html#p758509
 http://dxdy.ru/topic109998.html
@@ -400,7 +398,6 @@ http://dxdy.ru/topic116537.html
 http://dxdy.ru/topic107767.html
 http://dxdy.ru/topic102066.html
 http://dxdy.ru/topic85850.html
-http://dxdy.ru/topic14122.html
 http://dxdy.ru/topic105913.html
 http://dxdy.ru/topic105717.html
 http://dxdy.ru/topic106389.html
