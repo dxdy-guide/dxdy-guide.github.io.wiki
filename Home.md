@@ -2,8 +2,6 @@
 
 [Что такое "Избранное"?](http://dxdy.ru/topic118837.html)
 
-[Статистика форума](http://rockclimber.dxdy.ru/ords/)
-
 * Обсуждения математики
 
     * [О математике вообще](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/О-математике-вообще)
@@ -24,6 +22,8 @@
     * [Биология и медицина](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Биология-и-медицина)
     * [Гуманитарный раздел](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Гуманитарный-раздел)
     * [Беседы за чайным столом](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Беседы-за-чайным-столом)
+
+[Статистика форума](http://rockclimber.dxdy.ru/ords/)
 
 [Что делать, если в теме есть битые ссылки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Что-делать,-если-в-теме-есть-битые-ссылки)
 
