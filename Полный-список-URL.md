@@ -575,3 +575,4 @@ http://dxdy.ru/post463025.html
 http://dxdy.ru/topic47232.html
 http://dxdy.ru/topic120360.html
 http://dxdy.ru/post1086912.html#p1086912
+http://dxdy.ru/topic121708.html
