@@ -23,6 +23,8 @@
     * [Гуманитарный раздел](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Гуманитарный-раздел)
     * [Беседы за чайным столом](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Беседы-за-чайным-столом)
 
+[**Donate**: пожертвования для форума](http://dxdy.ru/donate.php)
+
 [Статистика форума](http://rockclimber.dxdy.ru/ords/)
 
 [Что делать, если в теме есть битые ссылки](https://github.com/dxdy-guide/dxdy-guide.github.io/wiki/Что-делать,-если-в-теме-есть-битые-ссылки)
