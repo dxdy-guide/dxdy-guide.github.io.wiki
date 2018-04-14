@@ -31,11 +31,9 @@ https://dxdy.ru/topic113070.html
 https://dxdy.ru/post1263296.html#p1263296
 https://dxdy.ru/topic124038.html
 https://dxdy.ru/topic125038.html
-https://dxdy.ru/topic95245.html
 https://dxdy.ru/topic97554.html
 https://dxdy.ru/topic7454.html
 https://dxdy.ru/topic80894.html
-https://dxdy.ru/topic81040.html
 https://dxdy.ru/topic98174.html
 https://dxdy.ru/topic70217.html
 https://dxdy.ru/topic69238.html
