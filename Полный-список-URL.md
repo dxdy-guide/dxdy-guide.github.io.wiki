@@ -19,7 +19,6 @@ https://dxdy.ru/topic52503.html
 https://dxdy.ru/topic124268.html
 https://dxdy.ru/topic125951.html
 https://dxdy.ru/topic125983.html
-https://dxdy.ru/topic125983.html
 https://dxdy.ru/topic126154.html
 https://dxdy.ru/topic125369.html
 https://dxdy.ru/topic125502.html
