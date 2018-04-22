@@ -2,6 +2,7 @@
 
 РЕДАКТОРАМ: добавляя в каталог новую ссылку, ОБЯЗАТЕЛЬНО копируйте ее на эту страницу.
 
+http://dxdy.ru/post617959.html#p617959
 https://dxdy.ru/topic103297.html
 https://dxdy.ru/topic114218.html
 https://dxdy.ru/post512097.html#p512097
