@@ -647,5 +647,4 @@ https://dxdy.ru/topic126132.html
 https://dxdy.ru/topic126136.html
 https://dxdy.ru/topic126428.html
 https://dxdy.ru/matematicheskij-spravochnik-f52.html
-https://dxdy.ru/topic1766.html
 https://dxdy.ru/topic72607.html
