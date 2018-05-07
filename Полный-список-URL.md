@@ -643,3 +643,6 @@ https://dxdy.ru/topic120360.html
 https://dxdy.ru/post1086912.html#p1086912
 https://dxdy.ru/topic121708.html
 https://dxdy.ru/topic121326.html
+https://dxdy.ru/topic126132.html
+https://dxdy.ru/topic126136.html
+https://dxdy.ru/topic126428.html
