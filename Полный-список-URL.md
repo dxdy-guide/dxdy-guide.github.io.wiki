@@ -677,3 +677,4 @@ https://dxdy.ru/topic126428.html
 https://dxdy.ru/matematicheskij-spravochnik-f52.html
 https://dxdy.ru/topic72607.html
 https://dxdy.ru/topic32848.html
+https://dxdy.ru/post1337508.html#p1337508
