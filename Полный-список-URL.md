@@ -691,3 +691,4 @@ https://dxdy.ru/topic72607.html
 https://dxdy.ru/topic32848.html
 https://dxdy.ru/post1337508.html#p1337508
 https://dxdy.ru/post1339283.html#p1339283
+https://dxdy.ru/topic129943.html
